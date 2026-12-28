@@ -1,0 +1,26 @@
+# Übergabedateien gelten nur für den laufenden Durchlauf
+.pipeline/
+
+# Berichte des Managers bleiben lokal und stören die Pipeline nicht
+manager-berichte/
+
+# Sicherheitsberichte beschreiben offene Schwachstellen und gehören nicht auf GitHub
+security-berichte/
+
+# Persönliche Claude-Einstellungen
+.claude/settings.local.json
+
+# Übliche Erzeugnisse von Build und Tests
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+.venv/
+__pycache__/
+.pytest_cache/
